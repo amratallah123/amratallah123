@@ -1,7 +1,7 @@
 # 👋 Hey there, I'm Amr Atallah
 
 🚀 Software Engineer | Full-Stack Specialist in (.NET & Angular & React & NodeJs) | AI-Enhanced Systems  
-🔧 3+ years building scalable, production-grade apps using modern front-end and back-end stacks.
+🔧 4 years building scalable, production-grade apps using modern front-end and back-end stacks.
 
 ---
 
