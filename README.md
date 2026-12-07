@@ -16,7 +16,7 @@
 
 ### 🔭 Now
 
-- Building a **fire alarm monitoring system** and **13+ Kafka microservices** for smart meters at **El Sewedy Electrometer**, on .NET 8 and React.
+- Building a **fire alarm monitoring system** and **13+ Kafka microservices** for smart meters at **El Sewedy Electrometer**, on .NET 8, Angular and React.
 - Reading *Designing Data-Intensive Applications* (2nd edition) chapter by chapter, and writing what I learn on [my blog](https://www.amratallah.space/blog). Raw notes live in [learning-log](https://github.com/amratallah123/learning-log).
 - Bringing AI into the engineering workflow: **MCP servers**, AI-assisted development and Playwright end-to-end tests.
 
